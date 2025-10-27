@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!-- 网站名称（浏览器标签显示的标题）：已改为“姻缘匹配测试 超准” -->
+    <title>姻缘匹配测试 超准</title>
+    <style>
+        /* 网页样式（控制外观，无需修改） */
+        body {
+            background-color: #f9f0ff;
+            text-align: center;
+            padding-top: 100px;
+            font-family: 微软雅黑;
+        }
+        .title {
+            color: #9333ea;
+            font-size: 36px;
+            margin-bottom: 50px;
+        }
+        .input-box {
+            margin: 20px;
+            font-size: 20px;
+            color: #6b21a8;
+        }
+        input {
+            padding: 10px 20px;
+            font-size: 18px;
+            border: 2px solid #c084fc;
+            border-radius: 5px;
+            margin-left: 10px;
+        }
+        button {
+            padding: 12px 40px;
+            font-size: 20px;
+            background-color: #a855f7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 30px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #9333ea;
+        }
+        .result {
+            margin-top: 50px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- 网页标题（页面顶部显示的文字）：已改为“姻缘匹配测试 超准” -->
+    <div class="title">💘 姻缘匹配测试 超准 💘</div>
+    
+    <div class="input-box">
+        输入第一个人的名字：<input type="text" id="name1" placeholder="例如：张三">
+    </div>
+    
+    <div class="input-box">
+        输入第二个人的名字：<input type="text" id="name2" placeholder="例如：李四">
+    </div>
+    
+    <button onclick="checkLove()">测试姻缘系数</button>
+    
+    <div class="result" id="loveResult"></div>
+
+    <!-- 核心匹配逻辑（唯一匹配：王子旭&何欣建，无需修改） -->
+    <script>
+        function checkLove() {
+            let name1 = document.getElementById("name1").value.trim().toLowerCase();
+            let name2 = document.getElementById("name2").value.trim().toLowerCase();
+            
+            if ((name1 === "王子旭" && name2 === "何欣建") || (name1 === "何欣建" && name2 === "王子旭")) {
+                document.getElementById("loveResult").style.color = "#be185d";
+                document.getElementById("loveResult").innerText = "🎉 姻缘系数100%！天生一对，完美匹配！";
+            } else {
+                document.getElementById("loveResult").style.color = "#6b7280";
+                document.getElementById("loveResult").innerText = "💔 姻缘系数0%！很遗憾，暂无缘分~";
+            }
+        }
+    </script>
+</body>
+</html>
